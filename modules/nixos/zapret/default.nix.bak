@@ -1,0 +1,20 @@
+{ inputs, ... }:
+
+{
+  imports = [
+    inputs.zapret-discord-youtube.nixosModules.withTestTools
+  ];
+
+  services.zapret-discord-youtube = {
+    enable = true;
+    configName = "general (ALT4)";
+
+    # Игровую фильтрацию пока не включаем.
+    gameFilter = "null";
+
+    listGeneral = [ "googlevideo.com" ];
+
+    # Оставляем стандартное поведение YouTube WS из модуля.
+    # IPv6 остаётся выключенным (значение по умолчанию).
+  };
+}

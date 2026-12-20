@@ -1,0 +1,26 @@
+<RCC>
+    <qresource prefix="/">
+        <file>teams/admiral.png</file>
+        <file>teams/akbars.png</file>
+        <file>teams/amur.png</file>
+        <file>teams/avangard.png</file>
+        <file>teams/avtomobilist.png</file>
+        <file>teams/baris.png</file>
+        <file>teams/cska.png</file>
+        <file>teams/dinamo_minsk.png</file>
+        <file>teams/dinamo_moscow.png</file>
+        <file>teams/dragons.png</file>
+        <file>teams/lada.png</file>
+        <file>teams/lokomotiv.png</file>
+        <file>teams/metallurg_mg.png</file>
+        <file>teams/neftekhimik.png</file>
+        <file>teams/salavat_ulaev.png</file>
+        <file>teams/severstal.png</file>
+        <file>teams/sibir.png</file>
+        <file>teams/ska.png</file>
+        <file>teams/sochi.png</file>
+        <file>teams/spartak.png</file>
+        <file>teams/torpedo.png</file>
+        <file>teams/traktor.png</file>
+    </qresource>
+</RCC>
